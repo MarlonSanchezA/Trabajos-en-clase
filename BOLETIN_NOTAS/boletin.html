@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boletín Estudiantil</title>
+  <link rel="stylesheet" href="css/boletin.css">
+  <script src="css/js/boletin.js" defer></script>
+</head>
+<body onload="listarNotas()">
+  <div class="logo">
+    <img src="ima/Logo.jpeg" alt="Logo del boletín">
+    <h2>Bienvenido a tu boletín estudiantil</h2>
+  </div>
+
+  <div class="estudiante">
+    <h3>Alumno: Marlon Sánchez</h3>
+  </div>
+
+  <section class="notas">
+    <h4>Notas: 
+      <input type="number" id="notaInput" placeholder="Ingrese nota" style="width: 120px;">
+      <button onclick="agregarNota()">Añadir</button>
+    </h4>
+    <ul id="listaNotas"></ul>
+  </section>
+
+  <div class="info">
+    <h4>Promedio: <span id="promedio"></span></h4>
+    <button onclick="calcularPromedio()">Calcular promedio</button>
+
+    <h4>Nota más alta: <span id="nota"></span></h4>
+    <button onclick="notaMasAlta()">Buscar nota más alta</button>
+
+    <h4>¿Hubo algún aplazo? <span id="aplazo"></span></h4>
+    <button onclick="hayAplazo()">Consultar aplazo</button>
+  </div>
+</body>
+</html>

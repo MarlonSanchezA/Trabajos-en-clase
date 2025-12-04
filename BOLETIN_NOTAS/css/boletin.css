@@ -1,0 +1,54 @@
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9; /* Fondo claro para mejorar la legibilidad */
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    color: brown;
+}
+
+h3 {
+    color: darkslateblue;
+}
+
+li {
+    font-weight: bolder;
+    color: blue;  /* Color azul para las notas */
+    margin-bottom: 10px;  /* Espacio entre las notas */
+}
+
+button {
+    height: 30px;
+    width: 150px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1e2a7d;  /* Cambio de color en hover */
+}
+
+.logo {
+    text-align: center;
+}
+
+.logo img {
+    height: 180px;
+    width: 180px;
+}
+
+.info span {
+    font-weight: bolder;
+    font-size: large;
+    color: blue;
+}
+
+/* Estilo adicional para los botones de acción */
+button {
+    font-size: 16px;
+    margin-top: 10px;
+}
